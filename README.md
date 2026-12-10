@@ -170,20 +170,19 @@
 <li>🌟 <ins>Grow as an AI/ML Professional</ins></li>
 </ul>
 
-
-
-<h3 align="center">📊 GitHub Statistics</h3>
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=abinayaa23&show_icons=true&theme=gruvbox&hide_border=true&rank_icon=github"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=abinayaa23&layout=compact&theme=gruvbox&hide_border=true"
-    height="165"
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=abinayaa23&show_icons=true&theme=gruvbox&hide_border=true" width="95%"/>
 </p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abinayaa23&layout=compact&theme=gruvbox&hide_border=true" width="70%"/>
+</p>
+
+
+
+
 
 
 <h2 align="center">🔥 GitHub Streak </h2>
