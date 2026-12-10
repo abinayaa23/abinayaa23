@@ -131,13 +131,12 @@ Tech Stack:
 <img src="https://img.shields.io/badge/LeetCode-abinayaa__23-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
 </a>
 
+<hr>
+
+<p align="center">
+  🤎 <b>Thanks for visiting my profile!</b> 🤎
 </p>
 
-
-🤎 Thanks for visiting my profile! 🤎
-
-<br><br>
-
-✨ Keep Learning • Keep Building • Keep Growing ✨
-
+<p align="center">
+  ✨ Learn • Build • Grow ✨
 </p>
