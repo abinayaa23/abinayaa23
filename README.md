@@ -59,17 +59,21 @@ Tech Stack:
 🧾 Built using Python and SQL.
 
   
+
 <h3>🎯 Areas of Interest</h3>
 
-<p>🤖 <ins>Artificial Intelligence</ins></p>
-<p>🧠 <ins>Machine Learning</ins></p>
-<p>🐍 <ins>Python Development</ins></p>
-<p>☕ <ins>Java Development</ins></p>
-<p>🌐 <ins>Web Development</ins></p>
-<p>🗄️ <ins>SQL & Database Management</ins></p>
-<p>🎙️ <ins>Voice-Based Applications</ins></p>
-<p>💡 <ins>Real-World Problem Solving</ins></p>
+<br>
 
+<ul>
+<li>🤖 <ins>Artificial Intelligence</ins></li>
+<li>🧠 <ins>Machine Learning</ins></li>
+<li>🐍 <ins>Python Development</ins></li>
+<li>☕ <ins>Java Development</ins></li>
+<li>🌐 <ins>Web Development</ins></li>
+<li>🗄️ <ins>SQL & Database Management</ins></li>
+<li>🎙️ <ins>Voice-Based Applications</ins></li>
+<li>💡 <ins>Real-World Problem Solving</ins></li>
+</ul>
 
 📚 Currently Learning
 
