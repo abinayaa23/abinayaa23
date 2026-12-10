@@ -21,42 +21,60 @@
 <p> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" /> </p>
  🔧 Tools
 <p> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> </p>
-🚀 My Projects
- 🌾 Smart Crop Advisory System for Local Farmers
+ 
 
-Tech Stack:
+<h2 align="center">🚀 Featured Projects</h2>
 
-<p> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" /> </p>
+<br>
 
-🌱 Developed a Smart Crop Advisory System for local farmers.
+<h3>🌾 1. Smart Crop Advisory System for Local Farmers</h3>
 
- 📊 Uses Python, SQL and Excel.
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+</p>
 
-💡 Focused on providing technology-based support for agricultural needs.
+- 🌱 A technology-based crop advisory system designed for local farmers.
+- 📊 Uses Python, SQL and Excel for data management.
+- 💡 Focuses on supporting agricultural decision-making.
 
-🔎 Smart Lost & Found Portal for College Campus
+<hr>
 
- Tech Stack:
+<h3>🔎 2. Smart Lost & Found Portal for College Campus</h3>
 
-<p> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> </p>
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+</p>
 
-🎓 Developed a Smart Lost & Found Portal for a college campus.
+- 🎓 A digital platform designed for managing lost and found items on campus.
+- 🔎 Helps students report and search for missing belongings.
+- 🌐 Combines frontend technologies with Java and SQL.
 
-🔎 Helps manage lost and found items digitally.
+<hr>
 
-🌐 Built using Java, HTML, CSS, JavaScript and SQL.
+<h3>🗣️ 3. Local Language Voice-Based Bill Generator</h3>
 
-🗣️ Local Language Voice-Based Bill Generator
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+</p>
 
-Tech Stack:
+- 🎙️ A voice-based application designed for bill generation using a local language.
+- 🧾 Uses voice interaction to support the billing process.
+- 💻 Developed using Python and SQL.
 
-<p> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" /> </p>
+<hr>
 
-🎙️ Developed a Local Language Voice-Based Bill Generator.
+<p align="center">
+  <b>✨ Turning Ideas into Practical Technology Solutions ✨</b>
+</p>
 
-🗣️ Uses voice-based interaction for bill generation.
-
-🧾 Built using Python and SQL.
+ 
 
 <h3>🎯 Areas of Interest</h3>
 <br>
