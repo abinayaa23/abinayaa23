@@ -1,17 +1,33 @@
 👋 Hi, I'm Abinaya!
 <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=D6A85F&center=true&vCenter=true&width=1000&lines=Artificial+Intelligence+%26+Machine+Learning+Student+%F0%9F%A4%96;Python+%7C+Java+%7C+Web+Developer+%F0%9F%92%BB;Building+Real-World+Projects+%F0%9F%9A%80;Learn+%7C+Build+%7C+Grow+%E2%9C%A8" /> </p> <p align="center"> <a href="https://github.com/abinayaa23"> <img src="https://img.shields.io/badge/GitHub-abinayaa23-3E2723?style=for-the-badge&logo=github&logoColor=white" /> </a> <a href="https://www.linkedin.com/in/abinaya-n-15a43a338"> <img src="https://img.shields.io/badge/LinkedIn-Abinaya%20N-795548?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> </p>
-🤎 About Me
 
-🎓 3rd Year Artificial Intelligence & Machine Learning Student
+<h2>🤎 About Me</h2>
 
-💻 Interested in Python, Java, Web Development & AI/ML
+<br>
 
-🤖 Passionate about technology and real-world problem solving
+<p>
+🎓 I'm a <b>Third-Year Artificial Intelligence & Machine Learning Engineering Student</b> passionate about technology and software development.
+</p>
 
-🌱 Continuously learning and improving my technical skills
+<p>
+💻 Interested in building applications using Python, Java and Web Technologies.
+</p>
 
-🚀 Interested in building useful and practical applications
+<p>
+🤖 Exploring Artificial Intelligence, Machine Learning and practical technology solutions.
+</p>
 
+<p>
+🌱 Continuously improving my programming, problem-solving and development skills.
+</p>
+
+<p>
+🚀 Enjoy learning new technologies and turning ideas into meaningful projects.
+</p>
+
+<p>
+🎯 Aspiring to become a skilled Software Developer and contribute to innovative solutions.
+</p>
 
 <h2 align="center">🛠️ Technical Skills & Technologies</h2>
 
