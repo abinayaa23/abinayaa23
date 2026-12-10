@@ -102,12 +102,17 @@ Tech Stack:
 <p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=abinayaa23&show_icons=true&theme=gruvbox&hide_border=true" height="170"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abinayaa23&layout=compact&theme=gruvbox&hide_border=true" height="170"/> </p>
 🔥 GitHub Streak
 <p align="center"> <img src="https://streak-stats.demolab.com?user=abinayaa23&theme=gruvbox&hide_border=true" /> </p>
-💭 Developer Philosophy
-<p align="center">
-🤎 Learn • Build • Improve • Repeat
-<br>
 
-✨ Every project is a step towards becoming a better developer. 🚀
+<h3 align="center">💭 Developer Philosophy</h3>
+
+<p align="center">
+  <b>🤎 Learn • Build • Improve • Repeat</b>
+</p>
+
+<p align="center">
+  <i>Every line of code is a step towards growth.</i> 🚀
+</p>
+
 
 </p>
 🤝 Let's Connect
