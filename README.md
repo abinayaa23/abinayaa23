@@ -58,12 +58,9 @@ Tech Stack:
 
 🧾 Built using Python and SQL.
 
-  
-
 <h3>🎯 Areas of Interest</h3>
 
 <br>
-
 <ul>
 <li>🤖 <ins>Artificial Intelligence</ins></li>
 <li>🧠 <ins>Machine Learning</ins></li>
@@ -75,19 +72,19 @@ Tech Stack:
 <li>💡 <ins>Real-World Problem Solving</ins></li>
 </ul>
 
-📚 Currently Learning
+<h3>📚 Currently Learning</h3>
 
-🤖 Artificial Intelligence & Machine Learning
+<br>
 
-🐍 Python
+<ul>
+<li>🤖 <ins>Artificial Intelligence & Machine Learning</ins></li>
+<li>🐍 <ins>Python</ins></li>
+<li>☕ <ins>Java</ins></li>
+<li>🌐 <ins>Web Development</ins></li>
+<li>🗄️ <ins>SQL</ins></li>
+<li>🧩 <ins>Problem Solving</ins></li>
+</ul>
 
-☕ Java
-
-🌐 Web Development
-
-🗄️ SQL
-
-🧩 Problem Solving
 
 🌱 Goals
 
