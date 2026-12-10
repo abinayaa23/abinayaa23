@@ -1,5 +1,5 @@
 
-<h1 align="center">👋 Hello, I'm Abinaya N!</h1>
+<h1 align="center">Hello,I'm Abinaya!</h1>
 
 <h3 align="center">
   🤎 AI & ML Engineering Student | Aspiring Software Developer
