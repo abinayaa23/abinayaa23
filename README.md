@@ -1,4 +1,4 @@
-👋 Hi, I'm Abinaya N!
+👋 Hi, I'm Abinaya!
 <p align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=D6A85F&center=true&vCenter=true&width=1000&lines=Artificial+Intelligence+%26+Machine+Learning+Student+%F0%9F%A4%96;Python+%7C+Java+%7C+Web+Developer+%F0%9F%92%BB;Building+Real-World+Projects+%F0%9F%9A%80;Learn+%7C+Build+%7C+Grow+%E2%9C%A8" /> </p> <p align="center"> <a href="https://github.com/abinayaa23"> <img src="https://img.shields.io/badge/GitHub-abinayaa23-3E2723?style=for-the-badge&logo=github&logoColor=white" /> </a> <a href="https://www.linkedin.com/in/abinaya-n-15a43a338"> <img src="https://img.shields.io/badge/LinkedIn-Abinaya%20N-795548?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> </p>
 🤎 About Me
 
