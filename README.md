@@ -114,14 +114,25 @@ Tech Stack:
 </p>
 
 
-</p>
-🤝 Let's Connect
-<p align="center"> <a href="https://github.com/abinayaa23"> <img src="https://img.shields.io/badge/GitHub-abinayaa23-3E2723?style=for-the-badge&logo=github&logoColor=white" /> </a>
 
-  
+<h3 align="center">🤝 Let's Connect</h3>
 
- <a href="https://www.linkedin.com/in/abinaya-n-15a43a338"> <img src="https://img.shields.io/badge/LinkedIn-Abinaya%20N-795548?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> </p>
 <p align="center">
+
+<a href="https://github.com/abinayaa23">
+<img src="https://img.shields.io/badge/GitHub-abinayaa23-3E2723?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/abinaya-n-15a43a338">
+<img src="https://img.shields.io/badge/LinkedIn-Abinaya%20N-795548?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/abinayaa_23/">
+<img src="https://img.shields.io/badge/LeetCode-abinayaa__23-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
+</a>
+
+</p>
+
 
 🤎 Thanks for visiting my profile! 🤎
 
