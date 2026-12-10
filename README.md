@@ -98,8 +98,20 @@ Tech Stack:
 </ul>
 
 
-📊 GitHub Stats
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=abinayaa23&show_icons=true&theme=gruvbox&hide_border=true" height="170"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abinayaa23&layout=compact&theme=gruvbox&hide_border=true" height="170"/> </p>
+
+<h3 align="center">📊 GitHub Statistics</h3>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=abinayaa23&show_icons=true&theme=gruvbox&hide_border=true&rank_icon=github"
+    height="165"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=abinayaa23&layout=compact&theme=gruvbox&hide_border=true"
+    height="165"
+  />
+</p>
+
 🔥 GitHub Streak
 <p align="center"> <img src="https://streak-stats.demolab.com?user=abinayaa23&theme=gruvbox&hide_border=true" /> </p>
 
