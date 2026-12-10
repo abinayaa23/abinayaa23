@@ -185,19 +185,28 @@
   />
 </p>
 
-🔥 GitHub Streak
-<p align="center"> <img src="https://streak-stats.demolab.com?user=abinayaa23&theme=gruvbox&hide_border=true" /> </p>
 
-<h3 align="center">💭 Developer Philosophy</h3>
+<h2 align="center">🔥 My Coding Journey</h2>
 
 <p align="center">
-  <b>🤎 Learn • Build • Improve • Repeat</b>
+  <i>Consistency is the key to becoming a better developer.</i>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=abinayaa23&theme=gruvbox&hide_border=true&border_radius=15&background=282828&ring=D6A85F&fire=FE8019&currStreakLabel=D6A85F" />
+</p>
+
+<br>
+
+<p align="center">
+  <b>🤎 Code • Commit • Contribute • Repeat</b>
 </p>
 
 <p align="center">
-  <i>Every line of code is a step towards growth.</i> 🚀
+  ✨ Every day is an opportunity to grow as a developer.
 </p>
-
 
 
 <h3 align="center">🤝 Let's Connect</h3>
