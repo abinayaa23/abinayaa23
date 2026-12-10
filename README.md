@@ -59,7 +59,6 @@ Tech Stack:
 🧾 Built using Python and SQL.
 
 <h3>🎯 Areas of Interest</h3>
-
 <br>
 <ul>
 <li>🤖 <ins>Artificial Intelligence</ins></li>
@@ -73,9 +72,7 @@ Tech Stack:
 </ul>
 
 <h3>📚 Currently Learning</h3>
-
 <br>
-
 <ul>
 <li>🤖 <ins>Artificial Intelligence & Machine Learning</ins></li>
 <li>🐍 <ins>Python</ins></li>
@@ -86,19 +83,20 @@ Tech Stack:
 </ul>
 
 
-🌱 Goals
 
-🎯 Build more practical AI/ML projects
+<h3>🌱 Goals</h3>
 
-💻 Improve my programming skills
+<br>
 
-🧠 Strengthen problem-solving abilities
+<ul>
+<li>🎯 <ins>Build More Practical AI/ML Projects</ins></li>
+<li>💻 <ins>Improve My Programming Skills</ins></li>
+<li>🧠 <ins>Strengthen Problem-Solving Abilities</ins></li>
+<li>🚀 <ins>Create Solutions for Real-World Problems</ins></li>
+<li>🤝 <ins>Explore Open Source</ins></li>
+<li>🌟 <ins>Grow as an AI/ML Professional</ins></li>
+</ul>
 
-🚀 Create solutions for real-world problems
-
-🤝 Explore Open Source
-
-🌟 Grow as an AI/ML professional
 
 📊 GitHub Stats
 <p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=abinayaa23&show_icons=true&theme=gruvbox&hide_border=true" height="170"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abinayaa23&layout=compact&theme=gruvbox&hide_border=true" height="170"/> </p>
