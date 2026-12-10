@@ -186,7 +186,7 @@
 </p>
 
 
-<h2 align="center">🔥 My Coding Journey</h2>
+<h2 align="center">🔥 GitHub Streak </h2>
 
 <p align="center">
   <i>Consistency is the key to becoming a better developer.</i>
